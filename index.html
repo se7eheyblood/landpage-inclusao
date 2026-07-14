@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Road Trip</title>
+    <link rel="shortcut icon" href="./img/icone.png">
+    <link rel="stylesheet" href="estilo.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">
+            <img src="./img/icone.png" alt="Road Trip">
+        </div>
+        
+        <h1 class="main-title">Road Trip</h1>
+        
+        <div class="header-controls" style="display: flex; align-items: center; gap: 20px; position: relative;">
+            
+            <div class="tts-container" style="position: relative;">
+                <button id="ttsToggle" class="control-btn" title="Leitura de Tela" style="background: none; border: none; cursor: pointer; font-size: 1.5rem; color: inherit; display: flex; align-items: center;">
+                    <i class="fa-solid fa-volume-xmark" id="ttsIcon"></i>
+                </button>
+                <div id="ttsMenu" class="tts-menu">
+                    <button class="tts-option" data-voice="off">Sem áudio</button>
+                    <button class="tts-option" data-voice="female">Voz Feminina</button>
+                    <button class="tts-option" data-voice="male">Voz Masculina</button>
+                </div>
+            </div>
+
+            <div class="theme-toggle" id="themeToggle" style="cursor: pointer; font-size: 1.5rem; display: flex; align-items: center;">
+                <i class="fa-solid fa-moon" id="themeIcon"></i>
+            </div>
+
+            <div class="menu-hamburger" id="menuToggle" style="cursor: pointer; font-size: 1.5rem; display: flex; align-items: center;">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <section class="slider-container" id="sliderContainer">
+        <div class="slider">
+            <img src="./img/imagem1.jpg" alt="frenteducati" class="slide active">
+            <img src="./img/imagem2.png" alt="ducatidelado" class="slide">
+            <img src="./img/imagem3.webp" alt="ducatipretaeverde" class="slide">
+            <img src="./img/imagem4.webp" alt="ducatipretaebranca" class="slide">
+            <img src="./img/imagem5.jpeg" alt="ducatiitalia" class="slide">
+            <img src="./img/imagem6.jpg" alt="lateralducati" class="slide">
+            <img src="./img/imagem7.jpg" alt="ducatipreta" class="slide">
+            <img src="./img/imagem8.webp" alt="lateralducati" class="slide">
+        </div>
+        
+        <button class="prev-btn" id="prevBtn"><i class="fa-solid fa-chevron-left"></i></button>
+        <button class="next-btn" id="nextBtn"><i class="fa-solid fa-chevron-right"></i></button>
+    </section>
+
+    <main class="cards-container">
+        <div class="card">
+            <div class="card-image-wrapper">
+                <img src="./img/imagem1.jpg" alt="frenteducati">
+            </div>
+            <h3>Rota Rústica</h3>
+            <p>Descubra caminhos inexplorados e paisagens de tirar o fôlego.</p>
+        </div>
+        <div class="card">
+            <div class="card-image-wrapper">
+                <img src="./img/imagem2.png" alt="Ducatidelado">
+            </div>
+            <h3>Litoral Norte</h3>
+            <p>Sinta a brisa do mar com as melhores paradas à beira-mar.</p>
+        </div>
+        <div class="card">
+            <div class="card-image-wrapper">
+                <img src="./img/imagem3.webp" alt="Ducatipretoeverde">
+            </div>
+            <h3>Serra Fluminense</h3>
+            <p>Curvas desafiadoras e o clima aconchegante da montanha.</p>
+        </div>
+        <div class="card">
+            <div class="card-image-wrapper">
+                <img src="./img/imagem4.webp" alt="Ducatipretaebranca">
+            </div>
+            <h3>Cânions do Sul</h3>
+            <p>Uma imensidão de vales profundos esperando sua visita.</p>
+        </div>
+        <div class="card">
+            <div class="card-image-wrapper">
+                <img src="./img/imagem5.jpeg" alt="Ducatiitalia">
+            </div>
+            <h3>Estrada Real</h3>
+            <p>História e cultura brasileira ao longo do caminho.</p>
+        </div>
+        <div class="card">
+            <div class="card-image-wrapper">
+                <img src="./img/imagem6.jpg" alt="lateralducati">
+            </div>
+            <h3>Deserto & Dunas</h3>
+            <p>Aventura extrema e pores do sol inesquecíveis na areia.</p>
+        </div>
+        <div class="card">
+            <div class="card-image-wrapper">
+                <img src="./img/imagem7.jpg" alt="Ducatipreta">
+            </div>
+            <h3>Rotas Históricas</h3>
+            <p>Cidades coloniais repletas de charme e gastronomia única.</p>
+        </div>
+        <div class="card">
+            <div class="card-image-wrapper">
+                <img src="./img/imagem8.webp" alt="lateralducati">
+            </div>
+            <h3>Destino Final</h3>
+            <p>O melhor lugar para descansar após uma longa jornada.</p>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="social-icons">
+            <a href="#" class="social-link facebook" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="social-link instagram" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="social-link tiktok" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+        </div>
+        <p class="copyright">&copy; 2026 Road Trip. Todos os direitos reservados.</p>
+    </footer>
+
+    <a href="https://wa.me/5500999999999" class="whatsapp-float" target="_blank" rel="noopener noreferrer">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <div vw class="enabled">
+        <div vw-access-button class="active"></div>
+        <div vw-plugin-wrapper>
+            <div class="vw-plugin-top-wrapper"></div>
+        </div>
+    </div>
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+    <script>
+        // Inicialização do plugin do VLibras
+        new window.VLibras.Widget('https://vlibras.gov.br/app');
+    </script>
+
+    <script src="script.js"></script>
+</body>
+</html>
